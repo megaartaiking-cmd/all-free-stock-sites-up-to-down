@@ -32,3 +32,14 @@ Curated list of **free stock websites** — photos, videos, icons, fonts, illust
 | Freepik Mockups | https://www.freepik.com/mockups | Device mockups |
 ---
 *Keywords: free stock photos, free images, free icons, free fonts, design resources*
+
+
+## Check the License Before You Publish
+
+"Free" does not always mean unrestricted. For every asset you download:
+
+1. **Read that asset's own license page** — terms can differ between sites, and even between free and premium items on the same site.
+2. **Note attribution requirements.** Some licenses (for example, many Freepik and Flaticon free downloads) require crediting the creator; keep the exact credit text with your project files.
+3. **Check commercial use.** Confirm the license allows the use you have in mind, such as ads, products for sale, or client work.
+4. **Look for model and property releases** when a photo or video shows recognizable people, logos, or branded locations — a stock license may not cover those rights.
+5. **Save a record** of the download page, license type, and date, so you can prove your rights if a platform ever questions the asset.

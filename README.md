@@ -34,6 +34,23 @@ Curated list of **free stock websites** — photos, videos, icons, fonts, illust
 *Keywords: free stock photos, free images, free icons, free fonts, design resources*
 
 
+## Finding better stock faster
+
+The difference between a five-minute search and an hour of scrolling is usually the query, not the site. A few habits that work across Pexels, Unsplash, Pixabay, and Freepik:
+
+- **Search the scene, not the subject.** `man working` returns posed office shots; `hands typing laptop coffee` returns the close-up you actually pictured. Add a place, an action, or a mood word.
+- **Try synonyms before giving up.** If `shopkeeper` is thin, try `store owner`, `small business`, or `market vendor` — contributors tag the same photo very differently.
+- **Use negative terms where supported.** On sites that accept them, `city skyline -night` or `portrait -studio` cuts out the whole style you do not want.
+- **Filter orientation and colour early.** Vertical for Shorts and Reels covers, horizontal for banners and thumbnails; a dominant-colour filter keeps a set of images looking like one design instead of five.
+
+Example queries worth copying:
+
+- `aerial coastline turquoise water` — travel banner, horizontal filter on
+- `elderly hands garden sunlight` — warm, human close-up instead of generic 'senior'
+- `empty desk notebook window light` — background with copy space for text
+
+When you find a good one, save two or three runners-up to a collection or a simple shortlist file with their page links. The next project then starts from your shortlist instead of from an empty search box — and you already know those assets' licenses.
+
 ## Check the License Before You Publish
 
 "Free" does not always mean unrestricted. For every asset you download:
